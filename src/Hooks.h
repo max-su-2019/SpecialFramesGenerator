@@ -26,7 +26,7 @@ namespace SFG
 	public:
 		static void InstallHook()
 		{
-			REL::Relocation<std::uintptr_t> Vtbl{ REL::ID(289509) };
+			REL::Relocation<std::uintptr_t> Vtbl{ REL::ID(289509) };  //1.5.97 179e3b0
 			func = Vtbl.write_vfunc(0x1, &Hook_IsCollisionEnabled);
 			INFO("Hook_IsCollisionEnabled");
 		}

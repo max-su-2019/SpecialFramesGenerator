@@ -43,12 +43,13 @@ namespace SFG
 				a_result = false;
 				return a_result;
 			}
-
+			/*
 			auto actorB = GetActor(a_collidableB);
 			if (actorB && NoclipFrames::IsActorNoclip(actorB, a_collidableA.GetCollisionLayer())) {
 				a_result = false;
 				return a_result;
 			}
+			*/
 		}
 
 		return a_result;
